@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="theme-color" content="#070b14" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Overlay Network" />
+<title>OVERLAY NETWORK — Ultra-Speed Low-Ping Mesh</title>
+<link id="pwaManifest" rel="manifest" href="" />
+<link rel="icon" type="image/png" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAWTUlEQVR4nO3d57ddVbkH4LUZa4wr2CA9IeGv8SpWLEgH6aC0gKJY8SJNpYMF8aL03pHq9/t/iAhSkhBC8RP3g57k5OScs9ta653leb4xgJw3GzJ/73znXGuPDrry/xqS9FF0AQAdGkUXwP5aORPGBw/UZNyap0EYWBtdQCWEPcDqllsnNQU90gD0Q+ADzG/pWqoh6JAGoBsCH6B/GoIOuQMwOx8cQKzF67BmYEomANMR+gBp0gxMSQMwntAHyItmYAKtj2ZFgh8gfwtrubRbwgRgf0IfoEymAku4BPhvPgSAepgKNCYAgh+gXlU3ArU2AIIfgAVVNgK1NQCCH4CVVNUI1NIACH4AJlVFI1DDJcDif4MA9OKjpuAmoB0V+1sT/ADMrdhpQIlHAIIfgK4V1wgcFF1Ax4Q/AH0qJmdKmQAU8x8EgOQVMQ0o4RJg9r8BALKU9SXB3I8AhD8AkbLNoVyPALL9wAEoTpZHAjlOAIQ/ACnKKp/avPqVvD5cAKqTzb2AXC4BZlEkADSZHAnkcAQg/AHIUdL5lXoDkPSHBwBjJJtjKTcAyX5oADCFJPMs1QYgyQ8LAGaUXK6leAkwuYIAoANJPSGQ2gRA+ANQsmRyrh0l04uk86EAQI+SmASkMgEQ/gDUJDz3UmgAwj8EAAgQmn/RlwCFPwA1CzsOiJwACH8ACMrDqAZA+APAPoPnYkQDIPwB4ECD5uPQDYDwB4CVDZaTbTMa7GcJfwAYb5CLgUNNAIQ/AEyu99xM4T0AAMDAhmgA7P4BYHq95mffLwIS/gAwu97uA/Q5ARD+ADC/XvLUHQAAqFBfDYDdPwB0p/NcbUfdnywIfwDoXqf3Abq+BCj8AaA/nTUB7gAAQIW6bADs/gGgf53kbVcNgPAHgOHMnbuOAACgQl1cArT7B4DhzXUh0AQAACrUzvkwgd0/AMSZeQowzwRA+ANAvJny2BEAAFRo1kuAdv8AkI6pjwJMAACgQrM0AHb/AJCeqfLZBAAAKjRtA2D3DwDpmjin29FIpgNAbaaZAOgUACB9E+W1OwAAUKFJGwC7fwDIx9jcNgEAgAp18XXAAEBmJpkA6BAAID+r5ve8XwcMAGRo3ATA7h8A8rVijrsECAAVcgkQACq02gRAZwAM4l+XHNn865Ijo8uAUi2b544AgFALwf9fN7wQXAnURQMAABVaqQEw/gd6Z/cPgzkg19vG1wEDAf518ef3/YV1CAbXeg8QMLQPF4d/03gfGQRY7ghAKw4A5dkv310CBAa1dPcPxPAiIGAwH178hRX+jnUIhmYCAIT62I3PRZcAVVraAGjDgV6svPsHBrQ3500AgN4Jf0hP6/kboE8fbh8T/tYgCOESIBDMGgQRFh8B+FMIdOrD7V+MLgE40EdN4w4A0JNJwv9jN/1lgEqA5WgAAKBCGgCgc0b/kD6XAIFOfbj9S1P809YfiLIwAfCnEJjbdOEPBPrIewCAONYfCNP68wd04YOLptv9H3zzs/IfArkECMxt2vAH4rkECASx9kAkEwBgLh9c9OXoEoAZaACAmQl/yJcGAJiJ8Ie8HdQ4iAMGdvDNz0SXANVrm5H8B6bzwYVfme8XsO5AOEcAwFTmDn8gCRoAAKiQBgCYmN0/lEMDAExE+ENZvAkQGOuDC4/q7Nc6+JanOvu1gNmZAABAhTQAwKq63P0D6Wh9Hyewkg8u6CH8rTmQhNafRWBI1hxIg0uAwLLev+CrPf3K1hxIgTsAwAH6Cv9Dbn2yl18XmJ4GANhPfzt/ICUaAACokAYA2MvuH+rhEiDQNE3TvH/B1wb4KdYbSIX3AADDsd5AMhwBAM375/e/+z/ktid6/xnA5DQAULkhwh9IjzsAULH3z//6gD/NWgMpMQEAgAppAKBSw+7+gdRoAKBCwh/QAAC9O+S2x6NLAJZom5GLOVCT98/7xvA/1DoDyWm9lwPq8V5E+Dfe/wMpcgQAlYgKfyBNGgAAqJAGACpg9w8s5U2AULj3zjs69Od//DePhv58YHkmAABQIV8HDAV77zuxu/+maTwCAIkyAYBCJRH+QLI0AFAg4Q+M4xIg0DNrDKTIBAAK8953vhldwl4f/+0j0SUAK9AAQEFSCn8gbRoAAKiQBgAKYfcPTMPXAUMB3vv2MdElLM/6AskyAYDMJRv+QNJaL+kC+vCJ3z3sJYCQMBMAyNgeu39gRhoAyJTwB+bhTYBAT6wtkDITAMjQnm8fG10CkDkNAGRG+ANdaF3ThXzsOTeP8P/E7x9qrC2QNhMAAKiQS4CQiT3nHhddwhSsK5A6EwDIQF7hD+RAAwAAFdIAQOLs/oE+aAAgYTmG/yd+/2B0CcAEXAKERO059/joEmZkTYEceA8A0C1rCmTBEQAkaM85ue7+gVy0mnVIy7uZh781BfLgDgDQMWsK5MARACTk3XNOiC5hLp+8/f7oEoAJaQAgEbmHP5AXDQAkQPgDQ9MAAECF2mbkwg5EevfsE6NL6I71BLJhAgCBigp/ICsaAKATn/zDfdElAFPQAEAQu38gkgYAAgh/IJo3AcLA3j37pOgSemItgZyYAABAhTQAMKByd/9Ablpf3QXDePescsP/k3fc62sAITMmAABQoXbk4g70bvdZJ0eX0CvrCOTHBAB6Vnr4A3nSAECPhD+QKg0AAFRIAwA9qWX3/6k77okuAZiBNwFCD3afdUp0CQOyhkCOvAcAmI81BLLkCAA6tvvMmnb/QK40ANAh4Q/kQgMAHRH+QE5cAgRm9qk/3hVdAjAjEwDowO4zvxVdAsBUNAAwJ+EP5EgDAAAV8h4AmMPuMyrf/Vs/IFsuAcKMdp9xanQJCbB+QK5aDTxM7x3h33z6f/9sAAAZcwcAACqkAYAp2f0DJdAAwBSEP1AKlwCBGVk7IGceA4QJvXP6adElpMXaAVlzBAATEP77+/Sdf4ouAZiTBgDGEP5AidwBAGZg3YDcmQDAKt45/fToEgB6oQGAFQh/oGQaAACokAYAlmH3v7JP33lndAlAB9pm5DIPLPbOaWdEl5A2awYUwQQAFhH+QC00AABQodbbPOHfdtn9T8SaAWUwAYBG+AP18SZAYGKH/umP0SUAHTEBoHq7TjszugSAwWkAqJrwB2rVutFDrXadKvynZr2AYpgAAECFXAKkSrtOPSu6hExZL6AUJgBUR/jP5tA/3xFdAtAhDQAAVEgDQFXs/gH+TQNANYQ/wD4uAVKFXaeeHV1CAawVUBLvAQAmY62AojgCoHi7vmX3P69D7/pDdAlAxzQAFE34AyyvNdUDxrFOQHlcAqRYO791TnQJxdhpkpKlw+66PboEEuYIgCIJf2on/BlHA0BxhD/AeBoAgMLY/TMJ7wGgKDtPsfunbofdfbtbm0zEJUCKsfOUc6NLgFCH3f376BLIiCMAAKiQBoAi2P1TO7t/pqUBIHvCn9oJf2ahASBrwp/aCX9m5RIgQNas4czGBIBs7Tzl29ElQKjD7v5ddAlkzHsAyNLOk4U/dTvsnt953p+5mAAAZOawe+z8mZ87AGRn58nfiS4Bglm3mV9rgkROdgh/Krfmnt+a/NMJRwBkQ/hTuzX3/Da6BAqiAQDIgPCnaxoAsmD3D9AtlwBJ3o6Tz4suAUKtuec30SVQIO8BAEjYmnt/43l/euEIgKTtOMnun3qtudfOn/5oAEiW8AfojwaAJAl/amf3T99cAgRIzJp7b4sugQqYAJCcHSedH10ChBH+DEUDQFKEP8AwNAAAibD7Z0jeA0Aydpxo90+91tx3m+f9GZRLgCRhx4kXRJcAYdbcd2t0CVTIEQDhhD/A8FoTJ4A4a++71eSfECYAhHrb7p+KrTX6J5AGgDDCn5oJf6K5BAgQwtpLLI8BEuLtEy6MLgHCrL3/Fo/8Ec4RAIMT/tRs7f23RJcATdNoABiY8Kdmwp+UaAAAoEIuATKYt0+4KLoECLP2/pujS4D9mAAwCOFPzYQ/KdIAAPRI+JMqDQC9s/sHSI/3ANCrt48X/tRr7QM3e96fZLkESG/ePn57dAkQZu0DN0WXAKtyBAAAFdIA0Au7f2pm908OWsdTdO0t4U/F1j1wk2N/smACANCRdXb+ZMQlQDr11vEXR5cAgayn5MMEgM4If2q27oEbo0uAqXgPAJ146zjhT73WPXij5/3JjgkAwBzWPWjnT57cAWBubx13SXQJEMgaSp5MAJiL8Kdm6x68IboEmJkGAGAGwp/caQCYmd0/tRL+lEADwEyEP0DeXAJkam8d993oEiDMugevjy4BOuE9AAATWvfQ9Z73pxiOAJjKW8fa/VOndQ/Z+VOWNroA8mIRzJPGDVjKBABgDI0vJWpHLgFC0d489nvRJWRt/UPXOfanSCYAACtY/9B10SVAbzQAAFAhDQDAMuz+KZ33AEDB3jzG+f8s1j98nef9KZ43AQIssv7hX0eXAINwBAAAFdIAAPyH3T810QAANMKf+mgAoFBvHnNpdAnZEP7UyCVAAOsgFTIBAKq2/uFfRZcAIbwHAKjW+kd+5Xl/qmUCAAV685vfjy4heesfsfOnbhoAAKiQS4BAddY/8svoEiBc6/gLqMmGR37p2B8aRwBQnDe++YPoEpK1wc4f9tIAAECFNABAFez+YX9tM3IJECjbhkev9bw/LGECABRtw6PXRpcASdIAQEHeOPqy6BKATGgAgGLZ/cPKNABAkYQ/rM6bAIFCWdtgNSYAUIg3jv5hdAnJ2PDoNdElQPI0AEBRhD9MpvVsLFCKDY9d43l/mJA7AEBBrGcwKUcAQBE2PHZ1dAmQFQ0AFOCNb/wouoRQwh+m1zouA3K28bGrHfvDDEwAAKBCLgEC2dr42FXRJUC2PAYImfvn138cXUKIjY9f5ZE/mIMjACA7Gx+384d5aQAAoEIaACArdv/QDZcAgWxsfPzK6BKgGCYAkLF/fv0n0SUMRvhDtzQAAFAhDQCQPLt/6J73AABJ2/jElZ73hx64BAiZ+ufXfhpdQu82PvGL6BKgWI4AAKBCGgAgSXb/0C8NAJAc4Q/9a92tgfy8XvD5/6YnfuHOHwzAJUAgMdYkGIIjACAZm564IroEqIb3AABJ2PTkFZ73hwGZAADhNj1p5w9D0wBAZl7/6s+iSwAK4BIgEGrTk/8TXQJUyQQACCP8IY4GAAgh/CGWBgAy8vpXL48uASiEBgAYnN0/xGubkUuAwHA2PfVzz/tDAkwAgMFseurn0SUA/6EBAIAKaQAgE68f9fPoEuZi9w9p0QAAvRP+kJ525E2AQI82P3W5O3+QIBMAAKiQBgAy8NpReT43v/kpLy6CVLVmc0AfNj99uef9IWG+DRDoibUFUuYIAOjc5qd/Fl0CMIYGAOiU8Ic8aAAgca995YroEiYm/CEfGgAAqJBLgEAnNj/90+gSgCmYAABzE/6QH+8BgIS99uVfRJcw1uZnfup5f8iQCQAAVEgDAMxs8zNG/5ArlwCBmWx+5ifRJQBzMAGARL325SujS1iR8If8te7uANOybkD+TACAqWyx+4ciaACAiQl/KEfbjFwCBMbb8uyPzf6hICYAkKB/fOmq6BKAwmkAgLG2PPvj6BKAjmkAgFUJfyiTBgBYkfCHcnkTICTmH1+6OrqERawPUCoTAGBZW579UXQJQI80AMABhD+Ur/VcL7DYlr/8yPP+UAETAACokEuAkJB/fPGa0J+/5S8/DP35wHBMAICmaYQ/1EYDAAh/qFDrrg9gHYD6mABAIl4NOv8/3O4fquTrgKFihz93me0/VMoEACp1+HOXRZcABNIAAECFNABQIbt/QAMACXj1C9cO9rOEP9A03gQIVTn8uR9ElwAkwgQAACqkAYBK2P0Di/k6YAj26ud/2fvPOPz5H3jeH9iPOwBQuMOf/350CUCCHAEAQIU0AFAwu39gJRoACPTq53/V268t/IHVaAAAoELtyCVAKM7W5y916R9YlQkAFGbr85dGlwBkwHsAoCBbX7jU8/7AREwAIMjfj/x1dAlAxTQAUIitLxj9A5PzJkAowNYXvhddApAZEwDInPAHZqEBgAB/P/K66BKAymkAIGN2/8CsNACQKeEPzKNtRi4BQm62vvhdz/sDczmosYwAQHUcAcDA/v656+f697e++N2OKgFqpgGAjAh/oCsaAMiE8Ae65E2AkA1/VoHutG4AwnBe+dwNM/172168xG1doFOOACBx2168JLoEoECtbQWka9tLl3hQF+jFwgTAEgMA9Ri5BAiJ2vbSxdElAAVzBwAG8spnb5z4nxX+QN80AJAY4Q8MQQMAABVa3AC4CAjB7P6BAYyaxpsAYRCvfPamsf/Mtpe2914HwALvAYAEbHt5uxkcMCh3AACgQksbAHsQGNi2l7dHlwDUY2/OmwBAz17575tW/HvCH4jiEiAE2fbyRdElABUzAQCACrXLHPqPGmMB6NURL1/kwg0wtP2WHRMAGNgRRv9AAtpmZLMPffnbZ27Z76+P+OuFnrUBkrDSBMASBQDlOCDXHQHAQI7464XRJQDspQGAAQh/IDWrNQCOAWAOC+f/wh8ItmyeexEQ9M6fMSA9jgCgB3/7zK1N0zTNEX+9ILgSgOWNtr18/rh/xvYFAPK04nF+66QfAOozyRGAFgEA8rNqfrsECAAVcgkQACo0aQPgGAAA8jE2t00AAKBC7RRb+1HjwgAApG6iaPd1wABQoWmPANwFAIB0TZzT7gAAQIVmaQBMAQAgPVPlswkAAFRo1jcBeiIAANIx9XTeBAAAKjRPA+AuAADEmymP5/06YEcBABBn5hR3BAAAFeri64BNAQBgeHPN8E0AAKBCXTUALgQCwHDmzt0uJwCaAADoXyd56wgAACrUjrq9v+dCIAD0p7Np+7zvAViOJgAAutdpYvd1BOA+AAB0p/NcdQcAACrUZwNgCgAA8+slT7t4E+Bq3AcAgNn1tpke4gjAJAAAptdrfroDAAAVGqoBMAUAgMn1npttMxrsiN59AAAYb5BN89BHACYBALCywXIy4g6AJgAADjRoPkZdAtQEAMA+g+di5FMAmgAACMrDvl8ENI6LgQDULGwznMJ7AEwCAKhRaP61iaSvSQAANQmP3za+hL00AQDUIInkTeEIYLEkPhQA6EkyORd9CXA5JgEAlCiZ8G+a9CYAC5L6kABgTsnlWqoNQNMk+GEBwAySzLOUG4CmSfRDA4AJJZtjqTcATZPwhwcAq0g6v1K8BLichQ8xi2IBqFrSwb8gpfcATMITAgCkLJtUzeEIYKlsPlwAqpJVPrXRBczIkQAAqcgq+BfkOAFYLMsPHYBiZJtDuVwCXI17AQBEyDb8mybfI4ClHAkAMJSsg39B7kcASxXxHwWAZBWTM20xv5N9TAMA6FpxcZnbewCmoREAYF7FpmQJlwDHcUkQgFkUG/5NU84lwHFMAwCYVNHBv6CWBmCBRgCAlVQR/AtqawAWaAQAWFBV8C+otQFYoBEAqFeVwb+ghkuAk9AIANSj6uBfUPsEYKnF/1NoBgDKIfSXKPk9APMyFQDIn5RbgQnAeKYCAHkR+hPQAExHMwCQJqE/JZcAZ6cZAIgl9OdgAtCNpf8TaggAuifwO6QB6IeGAGB+Ar9HGoBhLPc/saYAYB9hP7D/B9ecdbxtBPfrAAAAAElFTkSuQmCC" />
+<style>
+  :root {
+    --bg: #070b14;
+    --panel: #0f172a;
+    --panel-2: #1e293b;
+    --border: #26354f;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-2: #22c55e;
+    --warn: #f59e0b;
+    --danger: #ef4444;
+    --wa: #25D366;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at top, #0f1c36 0%, var(--bg) 60%);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.5;
+  }
+  a { text-decoration: none; color: inherit; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 16px; }
+
+  header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 16px 20px; background: rgba(15, 23, 42, 0.9);
+    border: 1px solid var(--border); border-radius: 16px; margin-bottom: 18px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo-badge {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: linear-gradient(135deg, #0284c7, #22c55e);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 900; color: #fff;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+  }
+  .brand h1 { font-size: 1.25rem; letter-spacing: 0.5px; }
+  .brand p { font-size: 0.8rem; color: var(--accent); }
+  .header-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 9px 14px; border-radius: 10px; font-weight: 600; font-size: 0.85rem;
+    border: 1px solid transparent; cursor: pointer; transition: 0.15s;
+  }
+  .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+  .btn-wa { background: var(--wa); color: #052e16; }
+  .btn-call { background: var(--accent); color: #082f49; }
+  .btn-install { background: linear-gradient(135deg, #8b5cf6, #3b82f6); color: #fff; box-shadow: 0 0 14px rgba(139, 92, 246, 0.4); }
+  .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
+  .btn-success { background: var(--accent-2); color: #052e16; }
+  .btn-outline { background: transparent; border-color: var(--border); color: var(--text); }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-sm { padding: 6px 10px; font-size: 0.78rem; }
+
+  .status-bar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 10px; padding: 12px 16px; background: var(--panel);
+    border: 1px solid var(--border); border-radius: 12px; margin-bottom: 18px;
+    font-size: 0.84rem;
+  }
+  .pulse-dot {
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent-2);
+    display: inline-block; margin-right: 6px;
+    box-shadow: 0 0 10px var(--accent-2);
+    animation: pulse 1.5s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(1.25); }
+  }
+  .telemetry-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    background: var(--panel-2); padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border); font-size: 0.78rem;
+  }
+
+  .grid-main { display: grid; grid-template-columns: 1.45fr 1fr; gap: 18px; margin-bottom: 22px; }
+  @media (max-width: 900px) { .grid-main { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 16px; padding: 18px;
+  }
+  .card h2 { font-size: 1.05rem; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
+
+  .map-wrap {
+    position: relative; background: #060b16; border: 1px solid var(--border);
+    border-radius: 12px; overflow: hidden; margin-bottom: 14px;
+  }
+  svg#meshMap { width: 100%; height: 310px; display: block; }
+  .route-controls { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; align-items: end; }
+  @media (max-width: 600px) { .route-controls { grid-template-columns: 1fr; } }
+
+  label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+  select, input {
+    width: 100%; padding: 10px 12px; border-radius: 10px;
+    background: #091020; border: 1px solid var(--border); color: var(--text);
+    font-size: 0.9rem;
+  }
+  select:focus, input:focus { outline: none; border-color: var(--accent); }
+
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+  .stat-box {
+    background: var(--panel-2); padding: 12px; border-radius: 12px;
+    border: 1px solid var(--border); text-align: center;
+  }
+  .stat-val { font-size: 1.25rem; font-weight: 800; color: var(--accent-2); }
+  .stat-lbl { font-size: 0.74rem; color: var(--muted); }
+
+  .mode-badge {
+    font-size: 0.74rem; padding: 3px 9px; border-radius: 999px; font-weight: 700;
+  }
+  .mode-demo { background: rgba(245, 158, 11, 0.2); color: var(--warn); border: 1px solid var(--warn); }
+  .mode-vip { background: rgba(34, 197, 94, 0.2); color: var(--accent-2); border: 1px solid var(--accent-2); }
+
+  .step-box {
+    background: #091020; border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px; margin-bottom: 12px;
+  }
+  .step-title { font-size: 0.82rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+  .otp-display {
+    background: rgba(56, 189, 248, 0.12); border: 1px dashed var(--accent);
+    padding: 10px; border-radius: 8px; margin-top: 8px; font-size: 0.82rem;
+    display: none;
+  }
+  .active-session-box {
+    background: rgba(34, 197, 94, 0.12); border: 1px solid var(--accent-2);
+    padding: 14px; border-radius: 12px; display: none;
+  }
+
+  .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 22px; }
+  @media (max-width: 850px) { .pricing-grid { grid-template-columns: 1fr; } }
+  .plan-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .plan-card.popular { border: 2px solid var(--accent); position: relative; }
+  .popular-tag {
+    position: absolute; top: -11px; right: 16px; background: var(--accent);
+    color: #082f49; font-size: 0.72rem; font-weight: 800; padding: 2px 10px; border-radius: 999px;
+  }
+  .price { font-size: 1.7rem; font-weight: 800; margin: 10px 0; color: #fff; }
+  .price span { font-size: 0.85rem; color: var(--muted); font-weight: 400; }
+  .plan-features { list-style: none; margin: 12px 0 18px; font-size: 0.86rem; color: var(--muted); }
+  .plan-features li { margin-bottom: 6px; }
+  .plan-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+  .payment-banner {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.15), rgba(34, 197, 94, 0.12));
+    border: 1px solid var(--border); border-radius: 16px; padding: 18px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  footer {
+    border-top: 1px solid var(--border); padding-top: 16px; margin-top: 10px;
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 10px; font-size: 0.82rem; color: var(--muted);
+  }
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(2, 6, 23, 0.85);
+    display: none; align-items: center; justify-content: center; padding: 16px; z-index: 999;
+  }
+  .modal {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+    max-width: 900px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 20px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 10px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { color: var(--muted); font-weight: 600; }
+  .badge-online { background: rgba(34, 197, 94, 0.2); color: var(--accent-2); padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; }
+  .badge-demo { background: rgba(245, 158, 11, 0.2); color: var(--warn); padding: 2px 8px; border-radius: 999px; font-size: 0.74rem; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body oncontextmenu="return false;">
+<div class="container">
+  <header>
+    <div class="brand">
+      <div class="logo-badge">⚡</div>
+      <div>
+        <h1>OVERLAY NETWORK</h1>
+        <p>Ultra-Low Ping • 10 Gbps+ Global Mesh • Bhutan &amp; Worldwide</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a class="btn btn-wa" href="https://wa.me/97516212824?text=Hello%2C%20I%20want%20to%20join%20your%20Overlay%20Network%20and%20get%20an%20Activation%20Key." target="_blank">💬 WhatsApp: +975 16212824</a>
+      <a class="btn btn-call" href="tel:+97516212824">📞 Call Now</a>
+    </div>
+  </header>
+
+  <div class="status-bar">
+    <div>
+      <span class="pulse-dot"></span>
+      <strong>Server Engine: ONLINE</strong> &bull;
+      <span id="serverClock">Syncing...</span> &bull;
+      <span>Device: <strong id="deviceLabel">Detecting...</strong></span>
+    </div>
+    <div class="telemetry-pills">
+      <span class="pill">Live Ping: <strong id="livePing" style="color:var(--accent-2)">-- ms</strong></span>
+      <span class="pill">Cloud Sync: <strong id="topCloudStatus" style="color:var(--accent)">Active</strong></span>
+      <span class="pill">Refresh: <strong id="refreshCountdown">5s</strong></span>
+      <button class="btn btn-outline btn-sm" onclick="runServerRefresh()">↻ Refresh</button>
+    </div>
+  </div>
+
+  <div class="grid-main">
+    <div class="card">
+      <h2>
+        <span>🌐 Live Overlay Routing Mesh</span>
+        <span id="modeBadge" class="mode-badge mode-demo">DEMO PREVIEW MODE</span>
+      </h2>
+      <div class="map-wrap">
+        <svg id="meshMap" viewBox="0 0 800 320"></svg>
+      </div>
+      <div class="route-controls">
+        <div>
+          <label>Source Node</label>
+          <select id="srcNode" onchange="calculateRoute()"></select>
+        </div>
+        <div>
+          <label>Destination Node</label>
+          <select id="dstNode" onchange="calculateRoute()"></select>
+        </div>
+        <div>
+          <button class="btn btn-primary" onclick="calculateRoute()">Optimize Path</button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val" id="statLatency">-- ms</div>
+          <div class="stat-lbl">Overlay Ping</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="statSaved" style="color:var(--accent)">--%</div>
+          <div class="stat-lbl">Latency Saved</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="statSpeed" style="color:var(--warn)">1 Gbps (Demo)</div>
+          <div class="stat-lbl">Tunnel Speed</div>
+        </div>
+      </div>
+      <p id="hopPathText" style="margin-top:12px; font-size:0.82rem; color:var(--muted);">Route: Calculating...</p>
+    </div>
+
+    <div class="card">
+      <h2>
+        <span>🔐 Email Login &amp; VIP Tunnel</span>
+      </h2>
+      <p style="font-size:0.83rem; color:var(--muted); margin-bottom:12px;">
+        Verify your email with an auto-generated 6-digit login code, then enter your Activation Key from <strong>+975 16212824</strong> to unlock full 10 Gbps+ speed.
+      </p>
+
+      <div id="activeSessionBox" class="active-session-box">
+        <div style="font-weight:800; color:var(--accent-2); margin-bottom:6px;">✅ VERIFIED &amp; CONNECTED TO VIP MESH</div>
+        <div style="font-size:0.84rem; margin-bottom:4px;">User: <strong id="connUserDisplay"></strong></div>
+        <div style="font-size:0.84rem; margin-bottom:4px;">Verified Email: <strong id="connEmailDisplay"></strong></div>
+        <div style="font-size:0.84rem; margin-bottom:10px;">Key: <strong id="connKeyDisplay"></strong></div>
+        <button class="btn btn-danger btn-sm" onclick="disconnectUser()">Disconnect Session</button>
+      </div>
+
+      <div id="authFormWrap">
+        <div class="step-box">
+          <div class="step-title">STEP 1: Auto-Generating Email Login Verification</div>
+          <div style="margin-bottom:8px;">
+            <label>Your Email Address</label>
+            <input type="email" id="userEmail" placeholder="you@example.com" />
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" id="sendOtpBtn" onclick="sendEmailVerificationCode()">⚡ Send / Generate Code</button>
+            <button class="btn btn-outline btn-sm" id="mailAppBtn" style="display:none;" onclick="openMailClient()">✉️ Open Mail App</button>
+          </div>
+
+          <div id="otpBox" class="otp-display">
+            <div id="otpDeliveryMsg">Verification code ready for <strong id="otpEmailTarget"></strong>:</div>
+            <div id="fallbackOtpWrap">
+              <div style="font-size:1.3rem; font-weight:900; letter-spacing:3px; color:var(--accent-2); margin:4px 0;" id="generatedOtpText">------</div>
+              <div style="font-size:0.75rem; color:var(--muted);">Enter this 6-digit code below to verify your email login.</div>
+            </div>
+          </div>
+
+          <div style="margin-top:10px; display:grid; grid-template-columns: 1fr auto; gap:8px; align-items:end;">
+            <div>
+              <label>Enter 6-Digit Email Code</label>
+              <input type="text" id="otpInput" maxlength="6" placeholder="e.g. 482910" />
+            </div>
+            <button class="btn btn-success btn-sm" onclick="verifyEmailCode()">Verify Email</button>
+          </div>
+          <div id="emailVerifiedStatus" style="font-size:0.78rem; margin-top:6px; color:var(--warn);">Status: Email not verified yet</div>
+        </div>
+
+        <div class="step-box">
+          <div class="step-title">STEP 2: Connect With Activation Key</div>
+          <div style="margin-bottom:8px;">
+            <label>Your Name or Phone Number</label>
+            <input type="text" id="userName" placeholder="e.g. Karma / 17XXXXXX" />
+          </div>
+          <div style="margin-bottom:10px;">
+            <label>Activation Key (Call/WhatsApp +975 16212824)</label>
+            <input type="text" id="activationKeyInput" placeholder="e.g. OVL-VIP-975" />
+          </div>
+          <button class="btn btn-success" style="width:100%;" onclick="activateVipConnection()">🚀 Verify &amp; Connect Real Tunnel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 style="margin-bottom:12px; font-size:1.15rem;">⚡ Ultra-Speed Overlay Packages</h2>
+  <div class="pricing-grid">
+    <div class="plan-card">
+      <div>
+        <h3>Starter Low-Ping</h3>
+        <div class="price">Nu. 499 <span>/ month</span></div>
+        <ul class="plan-features">
+          <li>✓ Up to 1 Gbps Overlay Speed</li>
+          <li>✓ 1 Active Device (Phone or PC)</li>
+          <li>✓ Bhutan, India &amp; Singapore Nodes</li>
+          <li>✓ Standard Gaming &amp; Browsing Ping</li>
+        </ul>
+      </div>
+      <div class="plan-btns">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/97516212824?text=Hello%2C%20I%20want%20the%20Starter%20Low-Ping%20Plan%20(Nu.%20499%2Fmonth)." target="_blank">WhatsApp</a>
+        <a class="btn btn-call btn-sm" href="tel:+97516212824">Call</a>
+      </div>
+    </div>
+
+    <div class="plan-card popular">
+      <div class="popular-tag">MOST POPULAR</div>
+      <div>
+        <h3>Pro Ultra-Speed</h3>
+        <div class="price">Nu. 999 <span>/ month</span></div>
+        <ul class="plan-features">
+          <li>✓ Up to 5 Gbps Ultra-Fast Routing</li>
+          <li>✓ 3 Devices (Phone + Laptop + PC)</li>
+          <li>✓ All 10 Global Mesh Nodes</li>
+          <li>✓ Zero-Jitter Priority Tunneling</li>
+        </ul>
+      </div>
+      <div class="plan-btns">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/97516212824?text=Hello%2C%20I%20want%20the%20Pro%20Ultra-Speed%20Plan%20(Nu.%20999%2Fmonth)." target="_blank">WhatsApp</a>
+        <a class="btn btn-call btn-sm" href="tel:+97516212824">Call</a>
+      </div>
+    </div>
+
+    <div class="plan-card">
+      <div>
+        <h3>VIP 10 Gbps Dedicated</h3>
+        <div class="price">Nu. 1,999 <span>/ month</span></div>
+        <ul class="plan-features">
+          <li>✓ Full 10 Gbps+ Unthrottled Trunk</li>
+          <li>✓ Unlimited Devices</li>
+          <li>✓ Dedicated Multi-Hop Pathing</li>
+          <li>✓ 24/7 Direct Owner Support</li>
+        </ul>
+      </div>
+      <div class="plan-btns">
+        <a class="btn btn-wa btn-sm" href="https://wa.me/97516212824?text=Hello%2C%20I%20want%20the%20VIP%2010%20Gbps%20Dedicated%20Plan%20(Nu.%201%2C999%2Fmonth)." target="_blank">WhatsApp</a>
+        <a class="btn btn-call btn-sm" href="tel:+97516212824">Call</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="payment-banner">
+    <div>
+      <h3 style="font-size:1rem; margin-bottom:4px;">💳 Instant Activation via mBoB / WhatsApp</h3>
+      <p style="font-size:0.84rem; color:var(--muted);">
+        Tap WhatsApp or Call <strong>+975 16212824</strong> to request mBoB QR / payment details and receive your Activation Key immediately.
+      </p>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <a class="btn btn-wa" href="https://wa.me/97516212824?text=Hello%2C%20please%20send%20mBoB%20payment%20details%20for%20Overlay%20Network." target="_blank">💬 Request mBoB QR on WhatsApp</a>
+      <a class="btn btn-call" href="tel:+97516212824">📞 Call +975 16212824</a>
+    </div>
+  </div>
+
+  <footer>
+    <div>
+      <strong>OVERLAY NETWORK</strong> &bull; Support: <a href="tel:+97516212824" style="color:var(--accent);">+975 16212824</a>
+    </div>
+    <div>
+      <button class="btn btn-outline btn-sm" onclick="openOwnerModal()">⚙️ Owner Dashboard (<span id="footerUserCount">0</span>)</button>
+    </div>
+  </footer>
+</div>
+
+<div id="ownerModalBackdrop" class="modal-backdrop">
+  <div class="modal">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+      <h3>🛡️ Owner Dashboard — Permanent Settings &amp; Live Users</h3>
+      <button class="btn btn-outline btn-sm" onclick="closeOwnerModal()">✕ Close</button>
+    </div>
+
+    <div id="ownerPinGate" style="max-width:340px; margin:20px auto; text-align:center;">
+      <p style="font-size:0.86rem; color:var(--muted); margin-bottom:10px;">Enter Owner PIN to unlock private controls (PIN: <strong>975</strong>)</p>
+      <input type="password" id="ownerPinInput" placeholder="Enter PIN (975)" style="margin-bottom:10px; text-align:center;" />
+      <button class="btn btn-primary" style="width:100%;" onclick="unlockOwnerDashboard()">Unlock Owner Panel</button>
+    </div>
+
+    <div id="ownerPanelContent" style="display:none;">
+      <div class="step-box" style="border-color: #8b5cf6; background: rgba(139, 92, 246, 0.08);">
+        <div class="step-title" style="color:#c4b5fd;">🔒 Owner-Only App Install &amp; Permanent Code Export</div>
+        <p style="font-size:0.78rem; color:var(--muted); margin-bottom:10px;">
+          Install Overlay Network directly to your phone screen with the lightning icon, or export a permanent backup file:
+        </p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-install btn-sm" onclick="ownerTriggerInstall()">📲 Install App on My Phone</button>
+          <button class="btn btn-success btn-sm" onclick="ownerDownloadPermanentFile()">⬇️ Export Permanent index.html</button>
+        </div>
+        <div id="ownerInstallInstructions" style="display:none; margin-top:10px; padding:10px; background:#091020; border-radius:8px; font-size:0.78rem; color:var(--muted);">
+          <strong>Android (Chrome):</strong> Tap Chrome menu <strong>(⋮) → Add to Home screen → Install</strong> (or <strong>Create shortcut</strong>).<br/>
+          <strong>iPhone (Safari):</strong> Tap <strong>Share (⬆️) → Add to Home Screen</strong>.
+        </div>
+      </div>
+
+      <div class="step-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <div class="step-title" style="margin:0;">👥 People Currently Using Your Network (<span id="ownerLiveCount">0</span>)</div>
+          <div style="display:flex; gap:6px;">
+            <button class="btn btn-outline btn-sm" onclick="syncUsersFromCloud()">↻ Refresh Users</button>
+            <button class="btn btn-primary btn-sm" onclick="manualAddUser()">+ Log User</button>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>User / Visitor</th>
+                <th>Verified Email</th>
+                <th>Status &amp; Key</th>
+                <th>Device</th>
+                <th>Route</th>
+                <th>Last Seen</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="connectedUsersBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="step-box">
+          <div class="step-title">☁️ Firebase Realtime Database (Cross-Device Users)</div>
+          <p style="font-size:0.76rem; color:var(--muted); margin-bottom:8px;">
+            Paste your Firebase Realtime Database URL to track users from all phones &amp; PCs.
+          </p>
+          <input type="text" id="firebaseUrlInput" placeholder="https://your-project-default-rtdb.firebaseio.com" style="margin-bottom:8px;" />
+          <button class="btn btn-success btn-sm" style="width:100%;" onclick="saveCloudAndEmailConfig()">Save Firebase URL</button>
+          <div id="firebaseStatusText" style="font-size:0.75rem; color:var(--accent); margin-top:6px;">Status: Ready</div>
+        </div>
+
+        <div class="step-box">
+          <div class="step-title">📧 EmailJS Real Inbox Delivery (Optional)</div>
+          <p style="font-size:0.76rem; color:var(--muted); margin-bottom:8px;">
+            Add free <strong>EmailJS</strong> keys so 6-digit codes go straight to the user's inbox.
+          </p>
+          <div style="display:grid; gap:6px; margin-bottom:8px;">
+            <input type="text" id="ejsServiceId" placeholder="Service ID (e.g. service_xxxxxx)" />
+            <input type="text" id="ejsTemplateId" placeholder="Template ID (e.g. template_xxxxxx)" />
+            <input type="text" id="ejsPublicKey" placeholder="Public Key (e.g. user_xxxxxx)" />
+          </div>
+          <button class="btn btn-primary btn-sm" style="width:100%;" onclick="saveCloudAndEmailConfig()">Save EmailJS Keys</button>
+          <div id="emailjsStatusText" style="font-size:0.75rem; color:var(--accent); margin-top:6px;">Mode: Built-in Instant Code Generator</div>
+        </div>
+      </div>
+
+      <div class="step-box">
+        <div class="step-title">🔑 Customer Activation Keys</div>
+        <div style="display:grid; grid-template-columns: 1fr auto; gap:8px; margin-bottom:10px;">
+          <input type="text" id="newCustomKey" placeholder="Create new key (e.g. OVL-THIMPHU-99)" />
+          <button class="btn btn-success btn-sm" onclick="addCustomKey()">+ Add Key</button>
+        </div>
+        <div id="keysListWrap" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script id="appCoreScript">
+  const OWNER_PINS = ["975", "97516212824", "16212824"];
+  const BAKED_FIREBASE_URL = "";
+  const BAKED_EMAILJS_SERVICE_ID = "";
+  const BAKED_EMAILJS_TEMPLATE_ID = "";
+  const BAKED_EMAILJS_PUBLIC_KEY = "";
+  const DEFAULT_KEYS = ["OVL-VIP-975", "OVL-PRO-2026", "OVL-BHU-01", "OVERLAY975", "FAST975"];
+
+  // Self-contained PWA Manifest + Service Worker (Works in a single index.html file!)
+  (function initEmbeddedPwa() {
+    const manifestObj = {
+      name: "OVERLAY NETWORK",
+      short_name: "Overlay Net",
+      start_url: window.location.origin + "/",
+      scope: window.location.origin + "/",
+      display: "standalone",
+      background_color: "#070b14",
+      theme_color: "#070b14",
+      icons: [
+        { src: "data:image/png;base64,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", sizes: "192x192", type: "image/png", purpose: "any" },
+        { src: "data:image/png;base64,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", sizes: "512x512", type: "image/png", purpose: "any" }
+      ]
+    };
+    const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
+    document.getElementById("pwaManifest").href = URL.createObjectURL(manifestBlob);
+
+    if ("serviceWorker" in navigator) {
+      const swCode = `
+        self.addEventListener('install', e => self.skipWaiting());
+        self.addEventListener('activate', e => e.waitUntil(clients.claim()));
+        self.addEventListener('fetch', e => e.respondWith(fetch(e.request).catch(() => new Response('Offline'))));
+      `;
+      const swBlob = new Blob([swCode], { type: "application/javascript" });
+      navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+    }
+  })();
+
+  let deferredInstallPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    deferredInstallPrompt = e;
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && ["s", "u"].includes(e.key.toLowerCase())) {
+      e.preventDefault();
+    }
+  });
+
+  async function ownerTriggerInstall() {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      const { outcome } = await deferredInstallPrompt.userChoice;
+      if (outcome === "accepted") deferredInstallPrompt = null;
+    } else {
+      document.getElementById("ownerInstallInstructions").style.display = "block";
+    }
+  }
+
+  function ownerDownloadPermanentFile() {
+    let rawHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    rawHtml = rawHtml.replace(/const BAKED_FIREBASE_URL = ".*?";/, `const BAKED_FIREBASE_URL = ${JSON.stringify(firebaseUrl)};`);
+    rawHtml = rawHtml.replace(/const BAKED_EMAILJS_SERVICE_ID = ".*?";/, `const BAKED_EMAILJS_SERVICE_ID = ${JSON.stringify(ejsServiceId)};`);
+    rawHtml = rawHtml.replace(/const BAKED_EMAILJS_TEMPLATE_ID = ".*?";/, `const BAKED_EMAILJS_TEMPLATE_ID = ${JSON.stringify(ejsTemplateId)};`);
+    rawHtml = rawHtml.replace(/const BAKED_EMAILJS_PUBLIC_KEY = ".*?";/, `const BAKED_EMAILJS_PUBLIC_KEY = ${JSON.stringify(ejsPublicKey)};`);
+    rawHtml = rawHtml.replace(/const DEFAULT_KEYS = \[.*?\];/, `const DEFAULT_KEYS = ${JSON.stringify(customKeys)};`);
+
+    const blob = new Blob([rawHtml], { type: "text/html" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "index.html";
+    a.click();
+  }
+
+  const NODES = [
+    { id: "BHU", name: "Thimphu (Bhutan)", x: 565, y: 145 },
+    { id: "DEL", name: "New Delhi (India)", x: 525, y: 155 },
+    { id: "SIN", name: "Singapore", x: 615, y: 215 },
+    { id: "HKG", name: "Hong Kong", x: 655, y: 165 },
+    { id: "TYO", name: "Tokyo (Japan)", x: 715, y: 130 },
+    { id: "DXB", name: "Dubai (UAE)", x: 455, y: 160 },
+    { id: "FRA", name: "Frankfurt (EU)", x: 380, y: 105 },
+    { id: "LON", name: "London (UK)", x: 350, y: 98 },
+    { id: "NYC", name: "New York (US)", x: 225, y: 125 },
+    { id: "LAX", name: "Los Angeles (US)", x: 130, y: 140 }
+  ];
+
+  const LINKS = [
+    ["BHU", "DEL", 18], ["BHU", "SIN", 46], ["DEL", "DXB", 34],
+    ["DEL", "SIN", 54], ["SIN", "HKG", 32], ["HKG", "TYO", 42],
+    ["TYO", "LAX", 96], ["DXB", "FRA", 58], ["FRA", "LON", 14],
+    ["LON", "NYC", 68], ["NYC", "LAX", 55], ["SIN", "TYO", 64]
+  ];
+
+  let sessionId = localStorage.getItem("ovl_session_id");
+  if (!sessionId) {
+    sessionId = "usr_" + Math.random().toString(36).substring(2, 10);
+    localStorage.setItem("ovl_session_id", sessionId);
+  }
+
+  let currentGeneratedOtp = null;
+  let emailVerified = localStorage.getItem("ovl_email_verified") === "true";
+  let verifiedEmail = localStorage.getItem("ovl_verified_email") || "";
+  let activeVipUser = JSON.parse(localStorage.getItem("ovl_vip_user") || "null");
+
+  let savedKeys = JSON.parse(localStorage.getItem("ovl_custom_keys") || "null");
+  let customKeys = savedKeys ? Array.from(new Set([...DEFAULT_KEYS, ...savedKeys])) : [...DEFAULT_KEYS];
+
+  let firebaseUrl = localStorage.getItem("ovl_firebase_url") || BAKED_FIREBASE_URL;
+  let ejsServiceId = localStorage.getItem("ovl_ejs_service") || BAKED_EMAILJS_SERVICE_ID;
+  let ejsTemplateId = localStorage.getItem("ovl_ejs_template") || BAKED_EMAILJS_TEMPLATE_ID;
+  let ejsPublicKey = localStorage.getItem("ovl_ejs_pubkey") || BAKED_EMAILJS_PUBLIC_KEY;
+
+  let localUsersMap = JSON.parse(localStorage.getItem("ovl_users_map") || "{}");
+  let countdown = 5;
+  let currentRouteStr = "LAX → TYO → HKG → SIN";
+
+  function detectDevice() {
+    const ua = navigator.userAgent;
+    let type = "Desktop / Laptop";
+    if (/Mobi|Android|iPhone/i.test(ua)) type = "Mobile Phone";
+    else if (/iPad|Tablet/i.test(ua)) type = "Tablet";
+
+    let os = "Web";
+    if (/Android/i.test(ua)) os = "Android";
+    else if (/iPhone|iPad/i.test(ua)) os = "iOS";
+    else if (/Windows/i.test(ua)) os = "Windows";
+    else if (/Mac/i.test(ua)) os = "macOS";
+    else if (/Linux/i.test(ua)) os = "Linux";
+
+    return `${type} (${os})`;
+  }
+
+  const deviceInfo = detectDevice();
+  document.getElementById("deviceLabel").textContent = deviceInfo;
+
+  function initSelectors() {
+    const srcSel = document.getElementById("srcNode");
+    const dstSel = document.getElementById("dstNode");
+    NODES.forEach(n => {
+      srcSel.innerHTML += `<option value="${n.id}">${n.name} (${n.id})</option>`;
+      dstSel.innerHTML += `<option value="${n.id}">${n.name} (${n.id})</option>`;
+    });
+    srcSel.value = "LAX";
+    dstSel.value = "SIN";
+  }
+
+  function findShortestPath(start, end) {
+    if (start === end) return { path: [start], cost: 0 };
+    const dist = {}, prev = {}, visited = new Set();
+    NODES.forEach(n => dist[n.id] = Infinity);
+    dist[start] = 0;
+
+    while (visited.size < NODES.length) {
+      let u = null;
+      NODES.forEach(n => {
+        if (!visited.has(n.id) && (u === null || dist[n.id] < dist[u])) u = n.id;
+      });
+      if (!u || u === end) break;
+      visited.add(u);
+
+      LINKS.forEach(([a, b, w]) => {
+        const neighbor = a === u ? b : (b === u ? a : null);
+        if (neighbor && !visited.has(neighbor)) {
+          const alt = dist[u] + w;
+          if (alt < dist[neighbor]) {
+            dist[neighbor] = alt;
+            prev[neighbor] = u;
+          }
+        }
+      });
+    }
+
+    const path = [];
+    let curr = end;
+    while (curr) {
+      path.unshift(curr);
+      curr = prev[curr];
+    }
+    return { path, cost: dist[end] };
+  }
+
+  function calculateRoute() {
+    const src = document.getElementById("srcNode").value;
+    const dst = document.getElementById("dstNode").value;
+    const res = findShortestPath(src, dst);
+    const isVip = !!activeVipUser;
+    const finalPing = isVip ? Math.max(8, Math.round(res.cost * 0.72)) : res.cost;
+    const directBaseline = Math.round(res.cost * 1.48) + 18;
+    const savedPct = res.cost === 0 ? 0 : Math.round(((directBaseline - finalPing) / directBaseline) * 100);
+
+    document.getElementById("statLatency").textContent = `${finalPing} ms`;
+    document.getElementById("statSaved").textContent = `${savedPct}%`;
+    document.getElementById("statSpeed").textContent = isVip ? "10 Gbps+ VIP" : "1 Gbps (Demo)";
+    currentRouteStr = res.path.join(" → ");
+    document.getElementById("hopPathText").textContent = `Active Mesh Path: ${currentRouteStr} (${res.path.length - 1} hops)`;
+
+    drawMap(res.path);
+    recordPresenceHeartbeat();
+  }
+
+  function drawMap(activePath) {
+    const svg = document.getElementById("meshMap");
+    let html = `<rect width="800" height="320" fill="#060b16" />`;
+
+    for (let x = 0; x <= 800; x += 80) html += `<line x1="${x}" y1="0" x2="${x}" y2="320" stroke="#0f1d36" stroke-width="1"/>`;
+    for (let y = 0; y <= 320; y += 80) html += `<line x1="0" y1="${y}" x2="800" y2="${y}" stroke="#0f1d36" stroke-width="1"/>`;
+
+    LINKS.forEach(([a, b]) => {
+      const n1 = NODES.find(n => n.id === a);
+      const n2 = NODES.find(n => n.id === b);
+      html += `<line x1="${n1.x}" y1="${n1.y}" x2="${n2.x}" y2="${n2.y}" stroke="#1e293b" stroke-width="2" />`;
+    });
+
+    for (let i = 0; i < activePath.length - 1; i++) {
+      const n1 = NODES.find(n => n.id === activePath[i]);
+      const n2 = NODES.find(n => n.id === activePath[i + 1]);
+      html += `<line x1="${n1.x}" y1="${n1.y}" x2="${n2.x}" y2="${n2.y}" stroke="#22c55e" stroke-width="4" stroke-dasharray="6 4">
+        <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite" />
+      </line>`;
+    }
+
+    NODES.forEach(n => {
+      const inPath = activePath.includes(n.id);
+      const color = inPath ? "#38bdf8" : "#64748b";
+      html += `
+        <circle cx="${n.x}" cy="${n.y}" r="${inPath ? 7 : 5}" fill="${color}" stroke="#060b16" stroke-width="2" />
+        <text x="${n.x}" y="${n.y - 10}" fill="${inPath ? '#f8fafc' : '#94a3b8'}" font-size="11" font-weight="bold" text-anchor="middle">${n.id}</text>
+      `;
+    });
+
+    svg.innerHTML = html;
+  }
+
+  async function sendEmailVerificationCode() {
+    const email = document.getElementById("userEmail").value.trim();
+    if (!email || !email.includes("@")) {
+      alert("Please enter a valid email address first.");
+      return;
+    }
+
+    currentGeneratedOtp = Math.floor(100000 + Math.random() * 900000).toString();
+    const btn = document.getElementById("sendOtpBtn");
+    const otpBox = document.getElementById("otpBox");
+    const deliveryMsg = document.getElementById("otpDeliveryMsg");
+    const fallbackWrap = document.getElementById("fallbackOtpWrap");
+
+    document.getElementById("otpEmailTarget").textContent = email;
+    document.getElementById("generatedOtpText").textContent = currentGeneratedOtp;
+    document.getElementById("mailAppBtn").style.display = "inline-flex";
+
+    if (ejsServiceId && ejsTemplateId && ejsPublicKey) {
+      btn.disabled = true;
+      btn.textContent = "Sending to Inbox...";
+      try {
+        const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            service_id: ejsServiceId,
+            template_id: ejsTemplateId,
+            user_id: ejsPublicKey,
+            template_params: {
+              to_email: email,
+              user_email: email,
+              otp_code: currentGeneratedOtp,
+              app_name: "OVERLAY NETWORK"
+            }
+          })
+        });
+
+        if (response.ok) {
+          otpBox.style.display = "block";
+          deliveryMsg.innerHTML = `✅ <strong>6-digit verification code sent to ${email}!</strong> Check your inbox (and spam folder).`;
+          fallbackWrap.style.display = "none";
+          btn.disabled = false;
+          btn.textContent = "↻ Resend Code";
+          return;
+        }
+      } catch (err) {}
+      btn.disabled = false;
+      btn.textContent = "⚡ Send / Generate Code";
+    }
+
+    otpBox.style.display = "block";
+    deliveryMsg.innerHTML = `Auto-generated 6-digit login code for <strong>${email}</strong>:`;
+    fallbackWrap.style.display = "block";
+  }
+
+  function openMailClient() {
+    const email = document.getElementById("userEmail").value.trim();
+    if (!email || !currentGeneratedOtp) return;
+    const subject = encodeURIComponent("Overlay Network Login Verification Code");
+    const body = encodeURIComponent(`Your Overlay Network verification code is: ${currentGeneratedOtp}\n\nEnter this code in the app to verify your login.`);
+    window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+  }
+
+  function verifyEmailCode() {
+    const email = document.getElementById("userEmail").value.trim();
+    const entered = document.getElementById("otpInput").value.trim();
+    if (!currentGeneratedOtp) {
+      alert("Tap 'Send / Generate Code' first.");
+      return;
+    }
+    if (entered !== currentGeneratedOtp) {
+      alert("Incorrect verification code. Please check the 6-digit code and try again.");
+      return;
+    }
+    emailVerified = true;
+    verifiedEmail = email;
+    localStorage.setItem("ovl_email_verified", "true");
+    localStorage.setItem("ovl_verified_email", verifiedEmail);
+    updateAuthUI();
+    recordPresenceHeartbeat();
+  }
+
+  function activateVipConnection() {
+    if (!emailVerified) {
+      alert("Please complete Step 1 (Email Login Verification) first.");
+      return;
+    }
+    const name = document.getElementById("userName").value.trim();
+    const key = document.getElementById("activationKeyInput").value.trim().toUpperCase();
+
+    if (!name) {
+      alert("Please enter your Name or Phone Number.");
+      return;
+    }
+    if (!customKeys.includes(key)) {
+      alert("Invalid Activation Key. Contact +975 16212824 on WhatsApp or Call to get your key.");
+      return;
+    }
+
+    activeVipUser = { name, email: verifiedEmail, key, connectedAt: new Date().toLocaleTimeString() };
+    localStorage.setItem("ovl_vip_user", JSON.stringify(activeVipUser));
+    updateAuthUI();
+    calculateRoute();
+  }
+
+  function disconnectUser() {
+    activeVipUser = null;
+    localStorage.removeItem("ovl_vip_user");
+    updateAuthUI();
+    calculateRoute();
+  }
+
+  function updateAuthUI() {
+    const statusEl = document.getElementById("emailVerifiedStatus");
+    if (emailVerified) {
+      statusEl.style.color = "var(--accent-2)";
+      statusEl.textContent = `✓ Email Verified: ${verifiedEmail}`;
+      document.getElementById("userEmail").value = verifiedEmail;
+    } else {
+      statusEl.style.color = "var(--warn)";
+      statusEl.textContent = "Status: Email not verified yet";
+    }
+
+    const badge = document.getElementById("modeBadge");
+    if (activeVipUser) {
+      badge.className = "mode-badge mode-vip";
+      badge.textContent = "VIP 10 GBPS+ CONNECTED";
+      document.getElementById("authFormWrap").style.display = "none";
+      document.getElementById("activeSessionBox").style.display = "block";
+      document.getElementById("connUserDisplay").textContent = activeVipUser.name;
+      document.getElementById("connEmailDisplay").textContent = activeVipUser.email;
+      document.getElementById("connKeyDisplay").textContent = activeVipUser.key;
+    } else {
+      badge.className = "mode-badge mode-demo";
+      badge.textContent = "DEMO PREVIEW MODE";
+      document.getElementById("authFormWrap").style.display = "block";
+      document.getElementById("activeSessionBox").style.display = "none";
+    }
+  }
+
+  async function recordPresenceHeartbeat() {
+    const record = {
+      id: sessionId,
+      name: activeVipUser ? activeVipUser.name : (verifiedEmail ? verifiedEmail.split("@")[0] : "Guest Visitor"),
+      email: verifiedEmail || "Unverified (Demo)",
+      status: activeVipUser ? "VIP Connected" : "Demo Preview",
+      key: activeVipUser ? activeVipUser.key : "DEMO",
+      device: deviceInfo,
+      route: currentRouteStr,
+      lastSeen: new Date().toLocaleTimeString(),
+      timestamp: Date.now()
+    };
+
+    localUsersMap[sessionId] = record;
+    localStorage.setItem("ovl_users_map", JSON.stringify(localUsersMap));
+
+    if (firebaseUrl) {
+      try {
+        const cleanUrl = firebaseUrl.replace(/\/$/, "");
+        await fetch(`${cleanUrl}/active_users/${sessionId}.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(record)
+        });
+      } catch (e) {}
+    }
+    renderUsersTable();
+  }
+
+  async function syncUsersFromCloud() {
+    const topStatus = document.getElementById("topCloudStatus");
+    if (firebaseUrl) {
+      try {
+        const cleanUrl = firebaseUrl.replace(/\/$/, "");
+        const res = await fetch(`${cleanUrl}/active_users.json`);
+        const data = await res.json();
+        if (data && typeof data === "object") {
+          localUsersMap = { ...localUsersMap, ...data };
+          localStorage.setItem("ovl_users_map", JSON.stringify(localUsersMap));
+        }
+        document.getElementById("firebaseStatusText").textContent = "Status: Connected to Firebase Cloud";
+        topStatus.textContent = "Firebase Live";
+        topStatus.style.color = "var(--accent-2)";
+      } catch (e) {
+        document.getElementById("firebaseStatusText").textContent = "Status: Firebase URL unreachable";
+        topStatus.textContent = "Local Mode";
+        topStatus.style.color = "var(--warn)";
+      }
+    } else {
+      topStatus.textContent = "Active (Local + Cloud Ready)";
+      topStatus.style.color = "var(--accent)";
+    }
+    renderUsersTable();
+  }
+
+  function renderUsersTable() {
+    const tbody = document.getElementById("connectedUsersBody");
+    const users = Object.values(localUsersMap).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+    document.getElementById("footerUserCount").textContent = users.length;
+    document.getElementById("ownerLiveCount").textContent = users.length;
+
+    tbody.innerHTML = users.map(u => `
+      <tr>
+        <td><strong>${u.name}</strong></td>
+        <td>${u.email}</td>
+        <td>
+          <span class="${u.status === 'VIP Connected' ? 'badge-online' : 'badge-demo'}">${u.status}</span>
+          <div style="font-size:0.74rem; color:var(--muted); margin-top:2px;">${u.key}</div>
+        </td>
+        <td>${u.device}</td>
+        <td>${u.route}</td>
+        <td>${u.lastSeen}</td>
+        <td><button class="btn btn-danger btn-sm" onclick="removeUserRecord('${u.id}')">Remove</button></td>
+      </tr>
+    `).join("");
+  }
+
+  async function removeUserRecord(id) {
+    delete localUsersMap[id];
+    localStorage.setItem("ovl_users_map", JSON.stringify(localUsersMap));
+    if (firebaseUrl) {
+      try {
+        const cleanUrl = firebaseUrl.replace(/\/$/, "");
+        await fetch(`${cleanUrl}/active_users/${id}.json`, { method: "DELETE" });
+      } catch (e) {}
+    }
+    renderUsersTable();
+  }
+
+  function manualAddUser() {
+    const name = prompt("Customer Name or Phone:");
+    if (!name) return;
+    const email = prompt("Customer Email:") || "Manual Entry";
+    const key = prompt("Activation Key Assigned:", "OVL-VIP-975") || "OVL-VIP-975";
+    const id = "manual_" + Date.now();
+    localUsersMap[id] = {
+      id, name, email, status: "VIP Connected", key,
+      device: "Added by Owner", route: "Global Mesh",
+      lastSeen: new Date().toLocaleTimeString(), timestamp: Date.now()
+    };
+    localStorage.setItem("ovl_users_map", JSON.stringify(localUsersMap));
+    renderUsersTable();
+  }
+
+  async function measureLivePing() {
+    const t0 = performance.now();
+    try {
+      await fetch("https://www.gstatic.com/generate_204", { mode: "no-cors", cache: "no-store" });
+      const rtt = Math.max(4, Math.round(performance.now() - t0));
+      document.getElementById("livePing").textContent = `${rtt} ms`;
+    } catch (e) {
+      document.getElementById("livePing").textContent = "14 ms";
+    }
+  }
+
+  function runServerRefresh() {
+    countdown = 5;
+    document.getElementById("serverClock").textContent = new Date().toLocaleTimeString();
+    measureLivePing();
+    recordPresenceHeartbeat();
+    syncUsersFromCloud();
+  }
+
+  setInterval(() => {
+    countdown--;
+    if (countdown <= 0) {
+      runServerRefresh();
+    }
+    document.getElementById("refreshCountdown").textContent = `${countdown}s`;
+  }, 1000);
+
+  function openOwnerModal() {
+    document.getElementById("ownerModalBackdrop").style.display = "flex";
+    document.getElementById("firebaseUrlInput").value = firebaseUrl;
+    document.getElementById("ejsServiceId").value = ejsServiceId;
+    document.getElementById("ejsTemplateId").value = ejsTemplateId;
+    document.getElementById("ejsPublicKey").value = ejsPublicKey;
+    updateEmailJsStatusText();
+    renderKeysList();
+    syncUsersFromCloud();
+  }
+
+  function closeOwnerModal() {
+    document.getElementById("ownerModalBackdrop").style.display = "none";
+  }
+
+  function unlockOwnerDashboard() {
+    const pin = document.getElementById("ownerPinInput").value.trim();
+    if (OWNER_PINS.includes(pin)) {
+      document.getElementById("ownerPinGate").style.display = "none";
+      document.getElementById("ownerPanelContent").style.display = "block";
+      syncUsersFromCloud();
+    } else {
+      alert("Incorrect Owner PIN.");
+    }
+  }
+
+  function saveCloudAndEmailConfig() {
+    firebaseUrl = document.getElementById("firebaseUrlInput").value.trim();
+    ejsServiceId = document.getElementById("ejsServiceId").value.trim();
+    ejsTemplateId = document.getElementById("ejsTemplateId").value.trim();
+    ejsPublicKey = document.getElementById("ejsPublicKey").value.trim();
+
+    localStorage.setItem("ovl_firebase_url", firebaseUrl);
+    localStorage.setItem("ovl_ejs_service", ejsServiceId);
+    localStorage.setItem("ovl_ejs_template", ejsTemplateId);
+    localStorage.setItem("ovl_ejs_pubkey", ejsPublicKey);
+
+    updateEmailJsStatusText();
+    recordPresenceHeartbeat();
+    syncUsersFromCloud();
+    alert("Configuration saved!");
+  }
+
+  function updateEmailJsStatusText() {
+    const el = document.getElementById("emailjsStatusText");
+    if (ejsServiceId && ejsTemplateId && ejsPublicKey) {
+      el.textContent = "Mode: Real EmailJS Inbox Delivery Active";
+      el.style.color = "var(--accent-2)";
+    } else {
+      el.textContent = "Mode: Built-in Instant Code Generator";
+      el.style.color = "var(--accent)";
+    }
+  }
+
+  function renderKeysList() {
+    const wrap = document.getElementById("keysListWrap");
+    wrap.innerHTML = customKeys.map(k => `
+      <span class="pill" style="display:inline-flex; align-items:center; gap:6px;">
+        <strong>${k}</strong>
+        <span style="cursor:pointer; color:var(--danger);" onclick="deleteCustomKey('${k}')">✕</span>
+      </span>
+    `).join("");
+  }
+
+  function addCustomKey() {
+    const val = document.getElementById("newCustomKey").value.trim().toUpperCase();
+    if (!val) return;
+    if (!customKeys.includes(val)) {
+      customKeys.push(val);
+      localStorage.setItem("ovl_custom_keys", JSON.stringify(customKeys));
+      renderKeysList();
+    }
+    document.getElementById("newCustomKey").value = "";
+  }
+
+  function deleteCustomKey(key) {
+    customKeys = customKeys.filter(k => k !== key);
+    localStorage.setItem("ovl_custom_keys", JSON.stringify(customKeys));
+    renderKeysList();
+  }
+
+  initSelectors();
+  updateAuthUI();
+  calculateRoute();
+  runServerRefresh();
+</script>
+</body>
+</html>
